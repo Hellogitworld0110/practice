@@ -2,7 +2,7 @@ import re
 
 
 def hello_world():
-    print("Hello, World from master branch!")
+    print("Hello, World from both branches!")
 
 
 def validate_username(username):
